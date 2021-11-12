@@ -1,5 +1,7 @@
+import utils.session
 import os
 from random import randint
+import utils.transport
 for i in range(1,365):
     for j in range(0,randint(1,10)):
         d=str(i) + ' days ago'
